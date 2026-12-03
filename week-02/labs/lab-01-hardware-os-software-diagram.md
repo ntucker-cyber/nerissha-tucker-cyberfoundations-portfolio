@@ -1,7 +1,9 @@
 # Week 2 Lab — Cybersecurity Landscape & Digital Infrastructure Overview
 
-**Student Name:**  
-**Date Completed:**  
+**Student Name:** Nerissha Tucker
+
+**Date Completed:** 10/7/2026
+
 **Module:** 1 — Digital Infrastructure & CLI | **Week:** 2  
 **Submission Path:** `week-02/labs/lab-01-hardware-os-software-diagram.md`
 
@@ -24,6 +26,8 @@ In this lab, you build a working mental model of the system you'll be securing t
 
 **Prerequisite:** Portfolio repo created from the CyberFoundations student template in Week 1. This file is already in your repo at `week-02/labs/lab-01-hardware-os-software-diagram.md`, ready to fill in.
 
+**New to the Lab Portal?** Watch this short walkthrough of how to find your Week 2 lab worksheet: [Accessing the Lab Worksheet — Step by Step](PASTE-VIDEO-LINK-HERE) *(~3 min)*.
+
 ---
 
 ## Part A — CyberFoundations City & the Cybersecurity Landscape
@@ -42,14 +46,16 @@ Work through the orientation content. It covers the same hardware/OS/software ma
 
 Open the CyberFoundations City map (introduced in Week 1, Lesson 6). Identify which district corresponds to Module 1 — Digital Infrastructure & CLI.
 
-**District name:**
+**District name:** Foundry District
+
 ```
-(enter the district name)
+Foundry District
 ```
 
 **Why this district fits this week's topics (1–2 sentences):**
+
 ```
-(your explanation)
+It provides the foundation for the components that make up the digital infrastructure. You can't protect something if you don't know what it is and how it functions.
 ```
 
 ---
@@ -62,36 +68,44 @@ A computer is a stack of layers: physical hardware at the bottom, an operating s
 
 Before drawing anything, list the three layers you'll diagram and one example of what lives at each layer.
 
-**Hardware layer — one example component:**
+**Hardware layer — one example component:** RAM
+
 ```
 (e.g., CPU, RAM, storage — your choice)
 ```
 
-**Operating system layer — name an OS:**
+**Operating system layer — name an OS:** Windows
+
 ```
 (e.g., Windows, Linux, macOS)
 ```
 
-**Software layer — one example application:**
+**Software layer — one example application:** Brave web browser
+
 ```
 (e.g., a web browser, a word processor)
 ```
 
 ### Step 2 — Sketch Your Diagram
 
-Sketch a simple diagram (hand-drawn and photographed, or built in any digital tool) showing how the hardware, OS, and software layers stack and interact. Arrows or labels showing "what talks to what" matter more than visual polish.
+Sketch a simple diagram (hand-drawn and photographed, or built in any digital tool) showing how the hardware, OS, and software layers stack and interact. Arrows or labels showing "what talks to what" matter more than visual polish. If you'd like a free browser-based option instead of hand-drawing, try [draw.io](https://www.drawio.com/) — no account required to get started.
 
-### Step 3 — Save and Embed Your Diagram
+### Step 3 — Upload and Embed Your Diagram
 
-Save your diagram as an image file in `assets/screenshots/week-02/` in your portfolio repo. Embed it below using a relative path — not an absolute path from your computer. See the CVI GitHub Handbook if you need a refresher on relative paths.
+Upload your diagram image directly into your repo's assets folder — keep it there rather than pasting it loose into this file, so all of this week's images stay together and organized.
 
-```markdown
-![Hardware/OS/software diagram](../../assets/screenshots/week-02/diagram.png)
-```
+1. Go to your portfolio repository on GitHub.com and navigate to `assets/screenshots/week-02/`.
+2. Click **Add file → Upload files**, then drag in your diagram image, and give it a descriptive name (lowercase, hyphens, no spaces, no timestamps — e.g. `hardware-os-software-diagram.png`).
+3. Scroll down and click **Commit changes**.
+4. Click on the uploaded image's filename to open it — you'll see the image itself displayed on the page.
+5. Right-click directly on the image and choose **Copy image address** (Chrome/Edge) or **Copy Image Link** (Firefox).
+6. Come back to this file, open the pencil (edit) icon, and paste that link into the embed line below, in place of the placeholder:
+
+![Hardware/OS/software diagram](https://raw.githubusercontent.com/ntucker-cyber/nerissha-tucker-cyberfoundations-portfolio/41658c9cb914c01b001255ff3475e699af349ddd/assets/screenshots/week-02/Hardware_OS_software%20Diagram.png)
+
+**If right-click doesn't show that option:** click the small download-arrow icon in the top-right of the image preview instead, then copy the URL from your browser's address bar.
 
 **My Diagram:**
-
-*(embed your diagram here)*
 
 ### Step 4 — Explain Your Diagram
 
@@ -112,7 +126,7 @@ Answer each question in your own words. These questions connect what you did in 
 If the operating system crashed on the computer you diagrammed, which layer(s) would stop working, and which (if any) would keep working? Explain your reasoning.
 
 ```
-(your answer here — minimum 3 sentences)
+Both the RAM and web browser. The web browser needs processing memory to function. RAM is the memory currently being used (the processing memory). RAM can't access memory nor complete processes if the OS isn't operational. 
 ```
 
 ### Analysis Question 2
@@ -120,7 +134,7 @@ If the operating system crashed on the computer you diagrammed, which layer(s) w
 Pick one piece of software you use daily. Trace it down through the OS to the hardware it ultimately depends on. What would happen to that software if the hardware layer failed?
 
 ```
-(your answer here — minimum 3 sentences)
+It depends on what type of failure the hardware experienced. If the RAM or CPU fails, then the software would stop working and any unsaved work would be lost. The program files and saved work will be accessible once the hardware is fixed. If the SSD fails the program nor the files/date will be accessible. 
 ```
 
 ### Analysis Question 3
@@ -128,7 +142,7 @@ Pick one piece of software you use daily. Trace it down through the OS to the ha
 Explain, in your own words, why a cybersecurity professional needs to understand all three layers — hardware, OS, and software — rather than just the software layer where most visible attacks (like phishing emails) happen.
 
 ```
-(your answer here — minimum 4 sentences)
+It's important to know all the layers because effective detection and defense requires knowing how they interact as a complete system. A phishing email is an entry point. Most cyberattacks exploit weaknesses across the entire system, not just one layer.
 ```
 
 ---
@@ -138,29 +152,39 @@ Explain, in your own words, why a cybersecurity professional needs to understand
 Answer each question in complete sentences.
 
 **1. What is the cybersecurity landscape, and why does it matter to someone starting this course?**
+
 ```
-(your answer here)
+The cybersecurity landscape is the complete environment in which attackers, defenders, infrastructure and everyday people interact at the same time. It's important to someone starting the course because it provides the "big picture" and shows that cybersecurity is broader than "Hackers vs. IT".
 ```
 
 **2. Which CyberFoundations City district did you identify in Part A, and how does its theme connect to the hardware/OS/software material in Part B?**
+
 ```
-(your answer here)
+Foundry District. It provides the foundation for the components that make up the digital infrastructure. You can't protect something if you don't know what it is and how it functions.
 ```
 
 **3. Of the three layers (hardware, OS, software), which one do you think is hardest to secure, and why?**
+
 ```
-(your answer here)
+Software. I feel that the software is the easiest access point to exploit. It constantly needs security patches and other updates date that most people rarely complete in a timely manner. This leaves the door open for attacks.
 ```
 
 ---
 
 ## Submission Checklist
 
-- [ ] Lab Portal Module 1 orientation completed
-- [ ] District identified and explained
-- [ ] Hardware, OS, and software layer examples listed
-- [ ] Diagram embedded using a relative path (not an absolute path from your computer)
-- [ ] Diagram explanation written in your own words (minimum 3 sentences)
-- [ ] All three Analysis Questions answered (minimum sentence counts met)
-- [ ] All three Lab Report Questions answered in complete sentences
-- [ ] This file is committed to your portfolio repo at `week-02/labs/lab-01-hardware-os-software-diagram.md`
+- [x] Lab Portal Module 1 orientation completed
+
+- [x] District identified and explained
+
+- [x] Hardware, OS, and software layer examples listed
+
+- [x] Diagram uploaded to `assets/screenshots/week-02/` and embedded using a copied image link (not pasted loose, not a local file path)
+
+- [x] Diagram explanation written in your own words (minimum 3 sentences)
+
+- [x] All three Analysis Questions answered (minimum sentence counts met)
+
+- [x] All three Lab Report Questions answered in complete sentences
+
+- [x] This file is committed to your portfolio repo at `week-02/labs/lab-01-hardware-os-software-diagram.md`
